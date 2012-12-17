@@ -1,4 +1,4 @@
-Below is a list of all the APIs that can be used and details of how and where to get the API keys. Unfortunately, the api keys are hostname specific.
+Below is a list of all the APIs that can be used and details of how and where to get the API keys. Unfortunately, the API keys are hostname specific so have to be regenerated for each instance of the site.
 
 ## Facebook
 * Go to https://developers.facebook.com/apps
