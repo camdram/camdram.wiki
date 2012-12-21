@@ -4,7 +4,7 @@ During the initial phases, the plan is to have both versions of camdram running 
 * If we wait until camdram is feature-complete before launching, it may never happen
 * Camdram has a few commonly used features (show diary, production vacancies), and a long tail of less commonly used features (infobase, email list administration etc).
 
-This means that, for now, any changes to the database have to be backwards-compatible so that both sites can access the data. (e.g. we can't delete fields/tables). I have a checkout of the existing camdram on my PC as well pointing at the same database for this purpose.
+This means that, for now, any changes to the database have to be backwards-compatible so that both sites can access the data. (e.g. we can't delete fields/tables). I have a checkout of the existing camdram on my PC pointing at the same database for this purpose.
 
 For milestone 1, we hope to implement:
 * A refreshed design and UI
@@ -23,7 +23,7 @@ In milestone 2, we can move over/implementation other lesser-used features one b
 * Infobase (maybe milestone 1 if time)
 * Role standardisation
 * Search for people by role (opt-in) (new feature)
-* OAuth + REST API
+* OAuth + REST API + documentation
 * Sign-out sheet generation
 
 Once all the above features have been implemented, camdram should be feature-complete for 99% of end users, and we should move beta.camdram.net (or whatever) to www.camdram.net, and put the existing camdram on something like old.camdram.net so that the relevant people (e.g. email list admins) can still access it. At this point we'll also have to worry about URL mapping, so that search engines indexes and bookmarks still work.
