@@ -1,5 +1,7 @@
 Welcome to the camdram wiki!
 
+[Development plan](/camdram/camdram/wiki/Development-plan)
+
 [API registration](/camdram/camdram/wiki/API-registration)
 
 [Console Tools](/camdram/camdram/wiki/Console-Tools)
