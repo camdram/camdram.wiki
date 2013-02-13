@@ -19,7 +19,7 @@ For milestone 1, we hope to implement:
 
 It is hoped that at this point, we can start to launch the site in phases (e.g. first to existing camdram admins, then society committees, then the gossip list, then everyone). From this point onwards, it may be harder to maintain backwards data compatibility, so we could opt to disable the relevant feature on the existing camdram when it's launched on the new one.
 
-In milestone 2, we can move over/implementation other lesser-used features one by one
+In milestone 2, we can move over/implement other lesser-used features one by one
 * Infobase (maybe milestone 1 if time)
 * Role standardisation
 * Search for people by role (opt-in) (new feature)
@@ -35,7 +35,7 @@ Milestone 3 - mainly features that will require talking with the relevant people
 * API that ADC website uses (hopefully migrate it to REST API above)
 * Forums
 
-Now, camdram should be feature-complete compared to the old camdram, we can go through a process of dropping any unused database columns/fields and generally tidying up.
+Now, camdram should be feature-complete compared to the old camdram, we can go through a process of dropping any unused database tables/fields and generally tidying up.
 
 That's probably enough for now - we can perhaps review how to proceed from here at a later date. It might be that we move to a system of continuous integration at this point and do away with milestones per-se, apart from for any larger projects. Some long-term ideas:
 
