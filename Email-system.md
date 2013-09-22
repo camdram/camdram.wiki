@@ -7,7 +7,8 @@ _NOTE: Camdram's current host server is named 'antigone'._
 1. Email hits antigone: handled by postfix MTA.
 2. Email for webteam@camdram.net: forwarded to personal (non-Camdram) email addresses.
 3. Email for websupport@camdram.net: forwarded to procmail MDA.
-4. Email hits procmail: ...
+4. Email hits procmail: spam deleted and everything else passed to PHP.
+5. PHP scripts do some sanitisation and parsing, write the message components to database, and send notification emails.
 
 The rest of this page just goes into more detail on each step above.
 
