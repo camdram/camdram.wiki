@@ -9,11 +9,13 @@ Email for the @camdram.net domain is all handled on antigone itself: that is, DN
 Camdram uses postfix's "[virtual alias table][2]" feature to determine what happens to emails.  The key to this is a textfile: `/etc/postfix/virtual`.  The `virtual` textfile is essentially a list of rules: "When the email's to: address is X, do Y with it."
 
 For example, one line in `virtual` might be: 
+
     bob@camdram.net bob@gmail.com
 
 This would redirect any email sent to bob@camdram.net, passing it on to bob@gmail.com.
 
 Making changes to email routing is essentially a case of editing `virtual` with your favourite text editor, then running the following command (as root) to pick up the changes:
+
     postmap /etc/postfix/virtual
 
 ## What is in the `virtual` file for Camdram?
