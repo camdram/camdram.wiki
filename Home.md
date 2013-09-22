@@ -7,3 +7,5 @@ Welcome to the camdram wiki!
 [Console Tools](/camdram/camdram/wiki/Console-Tools)
 
 [ACL system](/camdram/camdram/wiki/ACL-system)
+
+[Inbound email](/camdram/camdram/wiki/Inbound-Email)
