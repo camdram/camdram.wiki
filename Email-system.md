@@ -6,7 +6,7 @@ _NOTE: Camdram's current host server is called 'antigone'._
 
 Email for the @camdram.net domain is all handled on antigone itself: that is, DNS passes email for the domain to antigone.  Antigone runs a common piece of software called [postfix][1] to handle email initially.  
 
-Camdram uses postfix's "[virtual alias table][2]" feature to determine what happens to emails.  The key to this is a textfile: `/etc/postfix/virtual`.  The `virtual` textfile is essentially a list of rules: "When the email's to: address is X, do Y with it."
+Camdram uses postfix's "[virtual alias table][2]" feature to determine what happens to emails.  The key to this is a textfile: `/etc/postfix/virtual`.  The `virtual` textfile is essentially a list of rules: "When the email's `to:` address is X, do Y with it."
 
 For example, one line in `virtual` might be: 
 
@@ -18,7 +18,7 @@ Making changes to email routing is essentially a case of editing `virtual` with 
 
     postmap /etc/postfix/virtual
 
-## What is in the `virtual` file for Camdram?
+## What email routing happens for Camdram?
 
 1. For each Camdram admin, email sent to forename.surname@camdram.net is passed to their personal email accounts.
 2. Email sent to webteam@camdram.net is passed to all the forename.surname@camdram.net addresses.
@@ -29,6 +29,9 @@ Making changes to email routing is essentially a case of editing `virtual` with 
 ## Summary for managing changes to webteam@camdram.net
 
 The only thing you need to change to amend webteam@camdram.net is the postfix `virtual` file above.  There are no mailing list managers or other software involved.  
+
+* Add / remove lines for personal (forename.surname) email addresses as required (top of the file)
+* Edit the final line starting `webteam@camdram.net` to reflect the intended set of recipients.
 
 # After postfix: the support email system
 
