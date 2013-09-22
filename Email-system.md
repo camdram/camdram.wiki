@@ -83,11 +83,11 @@ It is also worth noting that everything procmail handles for user `camdram` is l
 
 At the time of writing, this is what happens:
 
-1. Any messages with header `X-Spam-Status` set to 'yes' get binned.  (How this header is set: yet to be documented.)
+1. Any messages with header `X-Spam-Status` set to 'yes' get binned. 
 2. Any other messages are passed to a PHP script for further processing.  
 3. Relevant email headers (`X-Original-To`, `To`, `From`, `Cc`, `Subject`, `Content-Type`, `Content-Transfer-Encoding`) are passed to the PHP script as arguments.
-4. The body of the message is passed to the PHP script via standard input.
-5. Note that attachments are not passed on by procmail.
+4. The body of the message is passed to the PHP script via standard input.  
+5. Note that attachments are not passed on by procmail.  Note also that the message "body" could include multiple versions of the same body text, for example a HTML and plain text version.
 
 The `camdram-procmailrc` file is always the canonical, up-to-date place to find out what happens.
 
@@ -101,7 +101,7 @@ This is outside of source control and of the web server's path: it's not directl
 
 However, `mail-helper.php` also does a few key pieces of pre-processing:
 * If the email was originally sent to support-<number>@camdram.net then it is regarding an existing support ticket, rather than a new ticket.  PHP parses out the issue number so it can be written to the database separately to link to the original ticket.
-* If the email is encoded in a way that isn't human-readable (either `base64` or `quoted-printable` encoding) then PHP converts it back to human-readable ASCII.  (This isn't working correctly at the time of writing.)
+* If the email is encoded in a way that isn't human-readable (either `base64` or `quoted-printable` encoding) then PHP converts it back to human-readable ASCII.  (This isn't working correctly at the time of writing: it doesn't cope with emails sent with both HTML and ASCII versions, among other things.)
 
 Having done any necessary pre-processing, a Camdram library function `addSupport` is called, from the `support.php` file.  This performs a little extra processing (that may or may not have a good reason to be done separately) to ensure the text will display correctly in a browser:
 * Convert special characters to their HTML entity equivalents.
@@ -113,3 +113,4 @@ The `addSupport` function then writes the components of the email message to Cam
 # Remaining mysteries
 
 * How do emails sent to support-<number>@camdram.net get routed correctly? They are not specifically handled by postfix, yet definitely end up being handled by procmail for user `camdram`.
+* How is the `X-Spam-Status` header set? Which tool does Camdram use and how can it be controlled?
