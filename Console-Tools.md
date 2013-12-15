@@ -2,8 +2,8 @@ The following tools can be run using:
 
 `php app/console [command]`
 
-## camdram:users:identities
-Automatically create identities for users based on their registered e-mail address. E.g. if Fred's registered e-mail address is fred.smith@gmail.com, it'll create a Google account identity so that he can log in using his Google Account using OAuth. Recognises Raven, Google, Yahoo, Windows Live, Facebook and Twitter
+## camdram:external-users:generate
+Automatically creates 'external users' for users based on their registered e-mail address. E.g. if Fred's registered e-mail address is fred.smith@gmail.com, it'll create a Google 'external_user' so that he can log in using his Google Account using OAuth. Recognises Raven, Google and Facebook email addresses.
 
 ## camdram:users:people-map
 Tries to map users to people by comparing their names. Some will be linked automatically; for others it will display some information and ask you to confirm.
@@ -14,8 +14,5 @@ Attempts to de-duplicate the people table. Automatically merges rows that use th
 ## camdram:people:remove-redundant
 Deletes rows from the people table which are not linked to any shows
 
-## camdram:groups:auto-create
-Attempts to create ACL groups based on existing societies. Needs finishing off
-
 ## camdram:entities:auto-social
-Attempts to link venues and societies to their Facebook pages/Twitter accounts using the relevant APIs. Needs tweaking.
+Attempts to link venues and societies to their Facebook pages/Twitter accounts using the relevant search APIs. It's rather over-eager at the moment at links some venues/societies to the wrong pages.
