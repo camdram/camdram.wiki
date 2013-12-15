@@ -9,3 +9,5 @@ Welcome to the camdram wiki!
 [ACL system](/camdram/camdram/wiki/ACL-system)
 
 [Inbound email](/camdram/camdram/wiki/Inbound-Email)
+
+[Sphinx setup guide](/camdram/camdram/wiki/Sphinx setup guide)
