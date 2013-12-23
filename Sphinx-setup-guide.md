@@ -27,4 +27,4 @@ If the Sphinx data store gets out of sync with the DB (e.g. if you've just impor
 If you intend to run a command which touches every relevant row in the DB (e.g. camdram:entites:slugs), then there's no need to run this command because the Doctrine listeners should pick up any changes.
 
 ## Filters
-Certain entity types have a 'is_indexable_callback:' defined in config.yml. This refers to a function on the entity which can be called to determine whether the object should be stored in the search index. E.g. for the Show entity, the function returns false if the show has not been authorised.
+Certain entity types have a 'is_indexable_callback:' defined in config.yml. This refers to a function on the entity which can be called to determine whether the object should be stored in the search index. E.g. for the Show entity, the function returns false if the show has not been authorised. NB: there is currently a bug which means that the 'populate' command ignores these filters.
