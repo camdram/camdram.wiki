@@ -22,7 +22,7 @@ Additionally, there is a Twig function, `is_granted`, which can be used to make 
 
 # Evaluating ACL requests
 
-The above calls get routed to Symfony's ACL system, which use a series of 'voters' defined in [src/Acts/CamdramSecurityBundle/Security/Acl/Voter](https://github.com/camdram/camdram/tree/master/src/Acts/CamdramSecurityBundle/Security/Acl/Voter). Access is only granted if at least one voter returns 'ACCESS_GRANTED', and zero voters return 'ACCESS_DENIED'. The voters are fairly self-explanatory, but a few examples are:
+The above calls get routed to Symfony's ACL system, which use a series of 'voters' defined in [src/Acts/CamdramSecurityBundle/Security/Acl/Voter](https://github.com/camdram/camdram/tree/master/src/Acts/CamdramSecurityBundle/Security/Acl/Voter). Access is only granted if the user is logged in, at least one voter returns 'ACCESS_GRANTED', and zero voters return 'ACCESS_DENIED'. The voters are fairly self-explanatory, but a few examples are:
 
  * the AdminVoter, which allows an admin to perform any task
  * the ShowVoter, which allows society and venue admins to edit and approve their shows
