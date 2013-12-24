@@ -11,3 +11,5 @@ Welcome to the camdram wiki!
 [Inbound email](/camdram/camdram/wiki/Inbound-Email)
 
 [Sphinx setup guide](/camdram/camdram/wiki/Sphinx setup guide)
+
+[Infobase setup](/camdram/camdram/wiki/Infobase setup)
