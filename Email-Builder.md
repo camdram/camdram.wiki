@@ -43,8 +43,36 @@ Before attempting to send, we should (a) parse the message to ensure it's valid 
 
 Only certain users should have access to the email builder. An admin can view and edit all email templates. A non-admin user can only edit or view the templates they have been assigned to, but can assign this right to other users (to simplify handover)
 
-# Sending the email
+# User Actions
+
+## Editing Introduction
+
+The user can edit the introductory text. It is based on the last full email that was sent.
+The user should be able to either edit it as plain text, or as HTML. (Possibly allow some form of wikitext?) 
+
+## Editing Boilerplate & CSS
+
+This should be in a sub page to discourage it being edited for each email.
+
+## Altering displayed adverts
+
+This could include
+
+* Hiding a role from an advert
+* Hiding all occurrences of a role from the email
+* Hiding a show from an email.
+
+If all adverts referring to a show are hidden, that show is itself hidden.
+
+## Viewing a preview
+
+Open an iframe or a separate browser window showing how the email should look.
+
+Any HTML errors should be highlighted as best as possible and presented to the user.
+
+## Sending the email
 
 The intention is that these emails be sent to a small number of addresses, one of which would be a list address. The email builder itself should not be used as a list server.
 
 One nice feature in V1 was BCCing the advert to the contact addresses for each advert, so they would know that the advert has been sent.
+
