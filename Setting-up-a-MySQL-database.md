@@ -24,22 +24,24 @@ Use Ctrl+D to exit the MySQL shell.
 
 ### Configure Camdram for MySQL
 Open app/config/parameters.yml (in the Camdram checkout directory). You should see the lines:
-    
+```yaml
     database_driver: pdo_sqlite
     database_host: localhost
     database_port: ~
     database_name: ~
     database_user: ~
     database_pass: ~
-
+```
 Change it to read:
-
+```yaml
     database_driver: pdo_mysql
     database_host: localhost
     database_port: ~
     database_name: camdram
     database_user: camdram
     database_pass: [the password you chose above]
+```
+Whitespace has meaning in YAML (the format of the configuration file), so ensure that there are exactly 4 spaces at the beginning of each of these lines (and that you don't accidentally convert them to tabs).
 
 ### Create the database tables and sample data
 Run the following two commands. The first runs all the database migrations to date, which creates all the DB tables, and the second generates some sample data
