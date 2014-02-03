@@ -1,6 +1,8 @@
-Welcome to the camdram wiki!
+Welcome to the Camdram wiki!
 
 [Development plan](/camdram/camdram/wiki/Development-plan)
+
+[Setting up an Apache virtual host](Setting-up-an-Apache-virtual-host)
 
 [API registration](/camdram/camdram/wiki/API-registration)
 
