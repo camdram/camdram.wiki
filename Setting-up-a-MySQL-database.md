@@ -85,3 +85,6 @@ This will create a file with the current date and time in /app/DoctrineMigration
     php app/console doctrine:migrations:migrate
 
 The migration file is what will eventually be applied to the live database, so make sure it is correct before committing. It may be necessary to modify the automatically generated SQL in certain circumstances (e.g. if you change a field name, it'll remove the old column and add the new one, whereas it should just rename the column so that data is preserved). It is recommended to consolidate multiple migrations into one migration file before committing (e.g. by deleting the new migrations, running the migrations again on a fresh database and doing a diff again).
+
+### Loading a database dump
+If you wish to import a database dump (e.g. if you have access to Tiberius and wish to import a copy of the live database), you are advised to completely delete and recreate the database before importing the .sql file, because while it's easy to delete the tables it's harder to delete all the foreign key constraints.
