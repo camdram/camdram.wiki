@@ -6,7 +6,7 @@ Camdram has a (growing but still somewhat incomplete) set of tests, which are us
     sudo pear config-set auto_discover 1
     sudo pear install pear.phpunit.de/PHPUnit
 
-All the tests can now be run using:
+All of Camdram's tests can be run using:
 
     ./runtests
 
