@@ -27,7 +27,7 @@ Populates the acts_time_periods and acts_week_names tables with Cambridge term d
 Camdram v2 adds a 'start_at' and 'end_at' fields to shows to ease searching for shows by date. These fields (and therefore this command) may be removed at some point as I have a feeling the fields aren't used that often.
 
 ## camdram:entities:social-news
-Currently broken. Pulls in the latest news from Facebook/Twitter for societies and venues with a Facebook/Twitter id saved. The idea is that this command will eventually run on a cron job.
+Pulls in the latest news from Facebook/Twitter for societies and venues with a Facebook/Twitter id saved. The idea is that this command will eventually run on a cron job.
 
 ## camdram:venues:location
 Uses the Google places API to automatically populate the lat/long of venues based on their name. The search is constrained to only return places in Cambridge. Like auto-social above, it produces a good starting point but there are some false matches and the results need tweaking afterwards.
