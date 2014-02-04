@@ -2,8 +2,6 @@ Welcome to the Camdram wiki!
 
 [Development plan](/camdram/camdram/wiki/Development-plan)
 
-[API registration](/camdram/camdram/wiki/API-registration)
-
 [Console Tools](/camdram/camdram/wiki/Console-Tools)
 
 [ACL system](/camdram/camdram/wiki/ACL-system)
@@ -21,5 +19,7 @@ Welcome to the Camdram wiki!
 [Setting up an Apache virtual host](Setting-up-an-Apache-virtual-host)
 
 [Setting up a MySQL database](Setting-up-a-MySQL-database)
+
+[External API registration](/camdram/camdram/wiki/API-registration)
 
 [Sphinx setup guide](/camdram/camdram/wiki/Sphinx setup guide)
