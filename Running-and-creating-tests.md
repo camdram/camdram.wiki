@@ -19,7 +19,7 @@ These can be run by themselves using
 
     phpunit -c app
 
-These each test a small part of the source code (normally a single class), while 'mocking out' the classes it depends on in order to isolate bugs that might exist elsewhere and to ensure they run quickly (e.g. it shouldn't use the database or make calls to external web services).
+These each test a small part of the source code (normally a single class), while 'mocking out' the classes it depends on in order to isolate bugs that might exist elsewhere and to ensure they run quickly (e.g. they shouldn't use the database or make calls to external web services).
 
 These tests live in the 'Tests' folder of each bundle. The folder structure inside 'Tests' mirrors the folder structure of the bundle. The [unit test for TextService](https://github.com/camdram/camdram/blob/master/src/Acts/CamdramBundle/Tests/Service/TextServiceTest.php) is one of the simpler examples to get started with, and the [PHPUnit docs](http://phpunit.de/manual/3.7/en/writing-tests-for-phpunit.html) are excellent.
 
