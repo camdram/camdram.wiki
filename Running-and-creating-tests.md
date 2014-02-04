@@ -23,6 +23,8 @@ These each test a small part of the source code (normally a single class), while
 
 These tests live in the 'Tests' folder of each bundle. The folder structure inside 'Tests' mirrors the folder structure of the bundle. The [unit test for TextService](https://github.com/camdram/camdram/blob/master/src/Acts/CamdramBundle/Tests/Service/TextServiceTest.php) is one of the simpler examples to get started with, and the [PHPUnit docs](http://phpunit.de/manual/3.7/en/writing-tests-for-phpunit.html) are excellent.
 
+Unit tests can also be a form of documentation of the code (e.g. if you wondered what exactly the 'detectLinks' method does in TextService you could look at e.g. the 'testDetectLinks_Urls' method of its test).
+
 ## Behat tests
 [Behat](http://behat.org/) is used for functional tests. These automatically drive the website as a user would and test for certain outcomes (e.g. there's a test that fills in the 'create account' form then checks that you are logged in). They can be run indivudally for each bundle using:
 
