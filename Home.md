@@ -10,6 +10,8 @@ Welcome to the Camdram wiki!
 
 [Infobase setup](/camdram/camdram/wiki/Infobase setup)
 
+[Running and creating tests](Running-and-creating-tests)
+
 ### Post set-up guides
 
 [A guide to the Camdram soure code](A-guide-to-the-Camdram-source-code)
@@ -19,8 +21,6 @@ Welcome to the Camdram wiki!
 [Setting up an Apache virtual host](Setting-up-an-Apache-virtual-host)
 
 [Setting up a MySQL database](Setting-up-a-MySQL-database)
-
-[Running and creating tests](Running-and-creating-tests)
 
 [External API registration](/camdram/camdram/wiki/API-registration)
 
