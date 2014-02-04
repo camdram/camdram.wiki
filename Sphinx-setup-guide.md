@@ -6,11 +6,9 @@ Sphinx (http://sphinxsearch.com/) is used by Camdram as the backend for the auto
 The Sphinx docs talk about two different ways of using Sphinx. We exclusively use the 'real-time' mode.
 
 ## search_provider
-This is a key in parameters.yml which dictates which search backend to use. At this point in time, there are two possible values:
+This is a key in app/config/parameters.yml which dictates which search backend to use. There are currently two possible values:
  * `doctrine` performs search queries directly on the database. Is slow and produces poorly-ranked results, but does not require Sphinx to be installed. This is the default for new installs
  * `sphinx` performs search queries using Sphinx. This is the value of parameters.yml in production.
-
-Note that at the moment, search_provider only affects the backend called when the autocomplete feature is used; it does not turn off the Doctrine listener which updates the Sphinx data store, which causes errors to be generated when actions are performed that write to the database if Sphinx is not running. For now, this feature can separately be turned off by adding `enabled: false` to the `acts_sphinx_realtime:` section in config.yml
 
 ## Setting up Sphinx
 Camdram requires Sphinx 2.1, which at the time of writing is greater than the version in most Linux repositories. Packages for a range of distros can be downloaded from http://sphinxsearch.com/downloads/release/.
