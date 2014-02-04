@@ -57,7 +57,9 @@ Scenario: I successfully sign up for an account
 
 These tests are written in pseudo-plain English, and each line is matched (using regexes) against a set of built-in rules as well as some custom rules, most of which are defined in 'Context' classes in src/CamdramBackendBundle/Features/Context. They run using a simulated web browser built into Symfony (no actual HTTP requests are made).
 
-Functional tests useful as they allow whole features and UI flows to be completely tested, but they are much slower than unit tests so should be reserved for more important features. They are also more brittle because they depend on the entire stack of dependencies (e.g. if there's a problem with the database then all the tests will fail even though the problem lies elsewhere).
+A fresh in-memory SQLite database is created for each scenario (this is reasonably fast because it is only stored in RAM). It is not populated with any data fixtures however - each test is responsible for creating the rows it requires.
+
+Functional tests are useful as they allow whole features and UI flows to be completely tested, but they are much slower than unit tests so should be reserved for more important features. They are also more brittle because they depend on the entire stack of dependencies (e.g. if there's a problem with the database then all the tests will fail even though the problem lies elsewhere).
 
 ## Travis CI
 `./runtests` is run automatically 'in the cloud' by Travis CI each time someone pushes new code to Github. The results and the status of any running tests can be viewed at https://travis-ci.org/camdram/camdram.
