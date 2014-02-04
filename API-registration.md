@@ -1,6 +1,6 @@
 With a fresh checkout, a 'test' external login page is enabled. When you try to e.g. log in with Facebook, you will be taken to a page which allows you to enter the data which would have been returned by Facebook if you had gone through the Facebook login process.
 
-To turn off the 'test' external login page (and actually redirect login requests to Facebook etc), change 'external_login_test_mode' in app/config/parameters.yml to `false`.
+To turn off the 'test' external login page (and actually redirect login requests to Facebook etc), change 'external_login_test_mode' in app/config/parameters.yml to `false`. This won't work however unless various API keys have been generated and added to parameters.yml.
 
 Below is a list of all the APIs that can be used and details of how and where to get the API keys. Unfortunately, the API keys are hostname specific so have to be regenerated for each instance of the site.
 
