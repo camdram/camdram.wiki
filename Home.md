@@ -20,6 +20,8 @@ Welcome to the Camdram wiki!
 
 [Setting up a MySQL database](Setting-up-a-MySQL-database)
 
+[Running and creating tests](Running-and-creating-tests)
+
 [External API registration](/camdram/camdram/wiki/API-registration)
 
 [Sphinx setup guide](/camdram/camdram/wiki/Sphinx setup guide)
