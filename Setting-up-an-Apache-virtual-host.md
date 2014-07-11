@@ -24,7 +24,7 @@ If you have previously been running Camdram using PHP's built-in web server, you
 
 ### Set up virtual host
 
-Create the file /etc/apache2/sites-available/camdram (you will need to be run, e.g. run `sudo nano /etc/apache2/sites-available/camdram`) with the following contents (changing the two paths as appropriate)
+Create the file /etc/apache2/sites-available/camdram.conf (you will need to be root, e.g. run `sudo nano /etc/apache2/sites-available/camdram`) with the following contents (changing the two paths as appropriate)
 
     <VirtualHost *:80>
             DocumentRoot /home/john/camdram/web #Change to the 'web' subdirectory of your checkout
