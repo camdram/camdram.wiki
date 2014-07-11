@@ -8,7 +8,7 @@ If it isn't already installed, install Apache2 from your package manager:
 ### Set up file permissions
 The contents of app/cache, app/logs and app/data must be set up such that both Apache and your login user have write access to files created there. The recommended way to do this is by installing setfacl
 
-    sudo apt-get install setfacl
+    sudo apt-get install acl
 
 You can then assign ACL rights to both the Apache user and your login user using the following commands:
 
