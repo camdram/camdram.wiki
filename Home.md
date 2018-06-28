@@ -10,7 +10,7 @@ Welcome to the Camdram wiki!
 
 [Inbound email](/camdram/camdram/wiki/Inbound)
 
-[Infobase setup](/camdram/camdram/wiki/Infobase setup)
+[Infobase setup](/camdram/camdram/wiki/Infobase-setup)
 
 [Running and creating tests](Running-and-creating-tests)
 
