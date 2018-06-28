@@ -26,4 +26,4 @@ Welcome to the Camdram wiki!
 
 [External API registration](/camdram/camdram/wiki/API-registration)
 
-[Sphinx setup guide](/camdram/camdram/wiki/Sphinx setup guide)
+[Sphinx setup guide](/camdram/camdram/wiki/Sphinx-setup-guide)
