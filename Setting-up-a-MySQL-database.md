@@ -5,7 +5,7 @@ This guide is designed for Debian-based linux distributions (e.g. Ubuntu). The s
 ### Install MySQL
 Run the following to install MySQL and the MySQL PHP extension from the repository:
 
-    sudo apt-get install mysql-server php5-mysql phpmyadmin
+    sudo apt-get install mysql-server php-mysql phpmyadmin
 
 The above also installs PHPMyAdmin, which is a useful brower-based tool for administering a MySQL database. 
 
