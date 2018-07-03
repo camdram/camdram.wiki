@@ -1,10 +1,6 @@
 Camdram has a (growing but still somewhat incomplete) set of tests, which are used to verify that Camdram is working.
 
- To run them you require `php5-sqlite` (it uses an in-memory SQLite database) and PHPUnit. The version of PHPUnit in the repositories may be sufficient, but if you get errors you can install PHPUnit from PEAR instead (uninstall the repository version first):
-
-    sudo apt-get install php-pear
-    sudo pear config-set auto_discover 1
-    sudo pear install pear.phpunit.de/PHPUnit
+To run them you must have `php-sqlite3` installed (it uses an in-memory SQLite database).
 
 All of Camdram's tests can be run using:
 
@@ -12,7 +8,7 @@ All of Camdram's tests can be run using:
 
 It is a good idea to run this before committing any significant changes, as it might detect if you've broken some functionality (caused a 'regression'). Of course, the effectiveness of the tests depends on their coverage - more can be done but the work so far has prioritised commonly used features (e.g. the login flow).
 
-There are two broad types of tests currently included in the source code: unit tests (written using [PHPUnit](http://phpunit.de/manual/3.7/en/index.html)) and functional tests (written using [Behat](http://behat.org/)).
+There are two broad types of tests currently included in the source code: unit tests (written using [PHPUnit](https://phpunit.de/manual/5.7/en/index.html)) and functional tests (written using [Behat](http://behat.org/)).
 
 ## PHPUnit tests
 These can be run by themselves using
