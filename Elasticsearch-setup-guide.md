@@ -1,4 +1,4 @@
-Sphinx (https://www.elastic.co/) is used by Camdram as the backend for its search features. It uses FOSElasticBundle (https://github.com/FriendsOfSymfony/FOSElasticaBundle). It hooks into Camdram in two ways:
+Elasticsearch (https://www.elastic.co/) is used by Camdram as the backend for its search features. It uses FOSElasticBundle (https://github.com/FriendsOfSymfony/FOSElasticaBundle). It hooks into Camdram in two ways:
 
  * There's a listener which listens into all Doctrine insert/update/delete queries, and syncs the changes to the Elasticsearch data store. The configuration parameter `search_enable_listeners` can be used to disable this feature.
  * The autocomplete feature queries Elasticsearch to get its results.
