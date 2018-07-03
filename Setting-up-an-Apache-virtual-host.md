@@ -3,7 +3,7 @@ These docs are designed for Debian-based linux distributions (e.g. Ubuntu). The 
 ### Install Apache
 If it isn't already installed, install Apache2 from your package manager:
 
-    sudo apt-get install apache2 libapache2-mod-php5
+    sudo apt-get install apache2 libapache2-mod-php
 
 You may also need to enable mod_headers if it isn't already enabled:
 
