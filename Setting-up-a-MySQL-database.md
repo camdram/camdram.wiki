@@ -52,7 +52,7 @@ Run the following two commands. The first runs all the database migrations to da
 If you get any 'out of memory' errors whilst during this you can allocate more memory for php per-command; see step (4) of the project README.md for details.  Doctrine is quite memory-greedy, though 512MB for the process should be sufficient.
 
 ### Database migrations
-Camdram v2 does not create the database schema directly - it uses annotations in the 'Entity' classes to generate the schema automatically using a library called Doctrine ([see docs](http://docs.doctrine-project.org/projects/doctrine-orm/en/latest/)) - this is how Camdram can trivially support the syntax differences between SQLite and MySQL. E.g. an abridged excerpt from /src/CamdramBundle/Entity/Show.php is shown below:
+The database schema is not created directly - it is inferred automatically from annotations in the 'Entity' classes using a library called Doctrine ([see docs](http://docs.doctrine-project.org/projects/doctrine-orm/en/latest/)) - this is how Camdram can trivially support the syntax differences between SQLite and MySQL. E.g. an abridged excerpt from /src/CamdramBundle/Entity/Show.php is shown below:
     
 ```php
 class Show
