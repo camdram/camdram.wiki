@@ -20,10 +20,12 @@ Welcome to the Camdram wiki!
 
 [The Symfony environments](The-Symfony-environments)
 
+[Webpack setup guide](/camdram/camdram/wiki/Webpack-setup-guide)
+
 [Setting up an Apache virtual host](Setting-up-an-Apache-virtual-host)
 
 [Setting up a MySQL database](Setting-up-a-MySQL-database)
 
 [External API registration](/camdram/camdram/wiki/API-registration)
 
-[Sphinx setup guide](/camdram/camdram/wiki/Sphinx-setup-guide)
+[Elasticsearch setup guide](/camdram/camdram/wiki/Elasticsearch-setup-guide)
