@@ -23,7 +23,7 @@ Unfortunately, the Node.js version in most package managers is insufficient, so 
 
 Yarn installation instructions can be found at https://yarnpkg.com/lang/en/docs/install/.
 
-Once these are both installed, run the following to download the necessary Node.js modules:
+Once these are both installed, run the following to download the necessary Node.js modules to `node_modules/`:
 
     $ yarn install
 
