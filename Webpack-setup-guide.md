@@ -7,14 +7,14 @@ The development versions of JS an SCSS assets are checked into the `assets/` fol
 
 Compiled JS and CSS files are served from `web/build`, which is not checked in. Webpack is used to create this folder.
 
-Webpack Encore also outputs `web/build/manifset.json`, which is a map from JS/CSS file paths used in Twig templates (e.g. `build/app.js`) to actual filenames, which contain cache-busting extensions (e.g. `build/app.6da44bae.js`). Symfony will throw an error if this file is not present.
+Webpack Encore also outputs `web/build/manifest.json`, which is a map from JS/CSS file paths used in Twig templates (e.g. `build/app.js`) to actual filenames, which contain cache-busting extensions (e.g. `build/app.6da44bae.js`). Symfony will throw an error if this file is not present.
 
 ### Download pre-built assets
 If you are only making backend changes (i.e. not making changes to the `assets/` directory), then you can run the command below to download minified assets from https://development.camdram.net/:
 
     $ php app/console camdram:assets:download
 
-This avoids the need to set up a Node.js toolchain locally if the assets from HEAD of master are sufficient. The command first downloads https://development.camdram.net/build/manifset.json (see above) to determine which files to download.
+This avoids the need to set up a Node.js toolchain locally if the assets from HEAD of master are sufficient. The command first downloads https://development.camdram.net/build/manifest.json (see above) to determine which files to download.
 
 ### Set up Webpack toolchain
 Node.js and the Yarn package manager are required to build assets.
