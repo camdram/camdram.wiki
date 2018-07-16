@@ -1,6 +1,6 @@
 Camdram has a (growing but still somewhat incomplete) set of tests, which are used to verify that Camdram is working.
 
-To run them you must have `php-sqlite3` installed (it uses an in-memory SQLite database).
+To run them you must have `php-sqlite3` installed (it uses a temporary SQLite database).
 
 All of Camdram's tests can be run using:
 
@@ -13,7 +13,7 @@ There are two broad types of tests currently included in the source code: unit t
 ## PHPUnit tests
 These can be run by themselves using
 
-    phpunit -c app
+    php bin/simple-phpunit
 
 These each test a small part of the source code (normally a single class), while 'mocking out' the classes it depends on in order to isolate bugs that might exist elsewhere and to ensure they run quickly (e.g. they shouldn't use the database or make calls to external web services).
 
@@ -24,8 +24,7 @@ Unit tests can also be a form of documentation of the code (e.g. if you wondered
 ## Behat tests
 [Behat](http://behat.org/) is used for functional tests. These automatically drive the website as a user would and test for certain outcomes (e.g. there's a test that fills in the 'create account' form then checks that you are logged in). They can be run indivudally for each bundle using:
 
-    php app/behat @ActsCamdramBundle
-    php app/behat @ActsCamdramSecurityBundle
+    php bin/behat
 
 The tests are defined in '.feature' files in the 'Features' folder of each bundle. E.g. the aforementioned 'create account' feature file starts:
 ```cucumber
