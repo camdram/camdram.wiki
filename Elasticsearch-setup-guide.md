@@ -20,7 +20,5 @@ Camdram currently runs on Elasticsearch 5.6. Installation instructions for Debia
 ## 'Populate' command
 If the Elasticsearch data store is out of sync with the DB (e.g. if you've just imported a dump of the database using phpMyAdmin or something), then you can run `php app/console fos:elastica:populate`, which automatically clears the datastore and re-populates it with current data from the database.
 
-If you intend to run a command which touches every relevant row in the DB (e.g. camdram:entites:slugs), then there's no need to run this command because the Doctrine listeners should pick up any changes.
-
 ## Filters
 Certain entity types have a 'indexable_callback:' defined in elasticsearch.yml. This refers to a function on the entity which can be called to determine whether the object should be stored in the search index. E.g. for the Show entity, the function returns false if the show has not been authorised.
