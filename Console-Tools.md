@@ -5,7 +5,7 @@ The following tools can be run using:
 ## camdram:admins
 Without any additional arguments it lists all active administrator accounts
 
-Pass `--grant 1234` or `--grant user@domain.com` to grant access to a new user (by user ID or e-mail address respectively). Pass `--revoke 1234` or `--revoke user@domain.com` to revoke access. Multiple `--grant`s and `--revoke`s can be passed on the same command line.
+Pass `--grant=1234` or `--grant=user@domain.com` to grant access to a new user (by user ID or e-mail address respectively). Pass `--revoke=1234` or `--revoke=user@domain.com` to revoke access. Multiple `--grant`s and `--revoke`s can be passed on the same command line.
 
 ## camdram:assets:download
 Download minified JS/CSS files from https://development.camdram.net. Useful for development purposes to avoid having to install NodeJS to get a working checkout.
