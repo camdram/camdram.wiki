@@ -3,7 +3,7 @@ The following tools can be run using:
 `php app/console [command]`
 
 ## camdram:admins
-Run without any arguments, it lists all active administrator accounts
+Without any additional arguments it lists all active administrator accounts
 
 Pass `--grant 1234` or `--grant user@domain.com` to grant access to a new user (by user ID or e-mail address respectively). Pass `--revoke 1234` or `--revoke user@domain.com` to revoke access. Multiple `--grant`s and `--revoke`s can be passed on the same command line.
 
