@@ -2,14 +2,19 @@ The following tools can be run using:
 
 `php app/console [command]`
 
-## camdram:people:remove-redundant
-Deletes rows from the people table which are not linked to any shows
+## camdram:admins
+Run without any arguments, it lists all active administrator accounts
 
-## camdram:entities:auto-social
-Attempts to link venues and societies to their Facebook pages/Twitter accounts using the relevant search APIs. It's rather over-eager at the moment at links some venues/societies to the wrong pages.
+Pass `--grant 1234` or `--grant user@domain.com` to grant access to a new user (by user ID or e-mail address respectively). Pass `--revoke 1234` or `--revoke user@domain.com` to revoke access. Multiple `--grant`s and `--revoke`s can be passed on the same command line.
 
-## camdram:time-periods:update
-Populates the acts_time_periods and acts_week_names tables with Cambridge term dates and week numbers. Called 'update' because it used to pull in an ical file. Now it automatically generates term dates up to 2030 based on knowledge of how term dates work)
+## camdram:assets:download
+Download minified JS/CSS files from https://development.camdram.net. Useful for development purposes to avoid having to install NodeJS to get a working checkout.
 
 ## camdram:entities:social-news
-Pulls in the latest news from Facebook/Twitter for societies and venues with a Facebook/Twitter id saved. The idea is that this command will eventually run on a cron job.
+Pulls in the latest news from Twitter for societies and venues with a linked Twitter account. Runs every 15 minutes on a cron job on Tiberius.
+
+## camdram:unauthorised-shows:email
+Sends a reminder e-mail to the admins of any unauthorised shows. Runs once per day on Tiberius.
+
+## camdram:people:remove-orphaned
+Remove people who are not "mapped" to another user and have zero roles
