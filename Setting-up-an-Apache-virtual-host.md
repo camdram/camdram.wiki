@@ -1,4 +1,4 @@
-These docs are designed for Debian-based linux distributions (e.g. Ubuntu). The steps for other distros should be similar (feel free to edit this page or create a new wiki page with any differences).
+These docs are designed for Debian-based Linux distributions (e.g. Ubuntu). The steps for other distros should be similar (feel free to edit this page or create a new wiki page with any differences).
 
 ### Install Apache
 If it isn't already installed, install Apache2 from your package manager:
@@ -20,7 +20,7 @@ You can then assign ACL rights to both the Apache user and your login user using
     sudo setfacl -R -m u:"$APACHEUSER":rwX -m u:`whoami`:rwX app/cache app/logs app/data
     sudo setfacl -dR -m u:"$APACHEUSER":rwX -m u:`whoami`:rwX app/cache app/logs app/data
 
-Other ways of achieving this are detailed in the setup guide in the Symfony docs (http://symfony.com/doc/2.8/setup/file_permissions.html)
+Other ways of achieving this are detailed in the setup guide in the Symfony docs (http://symfony.com/doc/2.8/setup/file_permissions.html).
 
 If you have previously been running Camdram using PHP's built-in web server, you should clear the cache at this point:
 
@@ -28,7 +28,7 @@ If you have previously been running Camdram using PHP's built-in web server, you
 
 ### Set up virtual host
 
-Create the file /etc/apache2/sites-available/camdram.conf (you will need to be root, e.g. run `sudo nano /etc/apache2/sites-available/camdram`) with the following contents (changing the two paths as appropriate)
+Create the file /etc/apache2/sites-available/camdram.conf (you will need to be root, e.g. run `sudoedit /etc/apache2/sites-available/camdram`) with the following contents (changing the two paths as appropriate)
 
     <VirtualHost *:80>
             DocumentRoot /home/john/camdram/web #Change to the 'web' subdirectory of your checkout
@@ -47,8 +47,8 @@ Enable this new virtual host and tell Apache to reload its settings:
     sudo a2ensite camdram
     sudo service apache2 reload
 
-Add the following line to /etc/hosts (again you need to edit it as root using e.g. `sudo nano /etc/hosts`) to tell your computer to point the hostname local.camdram.net to your computer:
+Add the following line to /etc/hosts (again you need to edit it as root using e.g. `sudoedit /etc/hosts`) to tell your computer to point the hostname local.camdram.net to your computer:
 
     127.0.0.1   local.camdram.net
 
-You should now be able to access camdram at http://local.camdram.net/app_dev.php
+You should now be able to access camdram at http://local.camdram.net/app_dev.php.
