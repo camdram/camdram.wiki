@@ -8,7 +8,7 @@ Welcome to the Camdram wiki!
 
 [ACL system](/camdram/camdram/wiki/ACL-system)
 
-[Inbound email](/camdram/camdram/wiki/Inbound)
+[Inbound email](/camdram/camdram/wiki/E-mail-processing)
 
 [Infobase setup](/camdram/camdram/wiki/Infobase-setup)
 
