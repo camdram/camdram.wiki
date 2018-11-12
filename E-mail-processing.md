@@ -7,6 +7,12 @@ Outgoing e-mail (from services running on Antigone) is forwarded to a Loho MTA f
 
 All outgoing SMTP requests require authentication and for logging/auditing purposes separate accounts are set up for each service (support, production, dev and Postal itself). Credentials are set up in the Postal GUI.
 
+Postal has to bind to port 25, which is ordinarily a privileged port which is only available to `root`. The following must be run to allow Ruby to do this as the `postal` user - this might need to be redone if the Ruby executable is upgraded.
+
+```
+sudo setcap 'cap_net_bind_service=+ep' /usr/bin/ruby2.3
+```
+
 ## SpamAssassin
 Postal is configured to filter all incoming e-mail using SpamAssassin before processing. Some custom rules are maintained in /etc/spamassassin/local.cnf
 
