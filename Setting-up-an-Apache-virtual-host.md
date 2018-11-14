@@ -10,7 +10,7 @@ You may also need to enable mod_headers if it isn't already enabled:
     sudo a2enmod headers
 
 ### Set up file permissions
-The contents of app/cache, app/logs and app/data must be set up such that both Apache and your login user have write access to files created there. The recommended way to do this is by installing setfacl
+The contents of app/cache, app/logs, app/data and web/media must be set up such that both Apache and your login user have write access to files created there. The recommended way to do this is by installing setfacl
 
     sudo apt-get install acl
 
