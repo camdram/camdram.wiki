@@ -17,10 +17,10 @@ The contents of app/cache, app/logs and app/data must be set up such that both A
 You can then assign ACL rights to both the Apache user and your login user using the following commands:
 
     APACHEUSER=`ps aux | grep -E '[a]pache|[h]ttpd|[_]www|[w]ww-data' | grep -v root | head -1 | cut -d\  -f1`
-    sudo setfacl -R -m u:"$APACHEUSER":rwX -m u:`whoami`:rwX app/cache app/logs app/data
-    sudo setfacl -dR -m u:"$APACHEUSER":rwX -m u:`whoami`:rwX app/cache app/logs app/data
+    sudo setfacl -R -m u:"$APACHEUSER":rwX -m u:`whoami`:rwX app/cache app/logs app/data web/media
+    sudo setfacl -dR -m u:"$APACHEUSER":rwX -m u:`whoami`:rwX app/cache app/logs app/data web/media
 
-Other ways of achieving this are detailed in the setup guide in the Symfony docs (http://symfony.com/doc/2.8/setup/file_permissions.html).
+Other ways of achieving this are detailed in the setup guide in the Symfony docs (http://symfony.com/doc/3.4/setup/file_permissions.html).
 
 If you have previously been running Camdram using PHP's built-in web server, you should clear the cache at this point:
 
