@@ -23,25 +23,14 @@ Create a database and a user for your copy of Camdram to use. You can either do 
 Use Ctrl+D to exit the MySQL shell.
 
 ### Configure Camdram for MySQL
-Open app/config/parameters.yml (in the Camdram checkout directory). You should see the lines:
+Open app/config/parameters.yml (in the Camdram checkout directory) and change the following line from:
 ```yaml
-    database_driver: pdo_sqlite
-    database_host: localhost
-    database_port: ~
-    database_name: ~
-    database_user: ~
-    database_pass: ~
+    env(DATABASE_URL): "sqlite:///%kernel.root_dir%/data/orm.db"
 ```
-Change it to read:
+to:
 ```yaml
-    database_driver: pdo_mysql
-    database_host: localhost
-    database_port: ~
-    database_name: camdram
-    database_user: camdram
-    database_pass: [the password you chose above]
+    env(DATABASE_URL): "mysql://camdram:[your password]@localhost/camdram"
 ```
-Whitespace has meaning in YAML (the format of the configuration file), so ensure that there are exactly 4 spaces at the beginning of each of these lines (and that you don't accidentally convert them to tabs).
 
 ### Create the database tables and sample data
 Run the following two commands. The first runs all the database migrations to date, which creates all the DB tables, and the second generates some sample data
