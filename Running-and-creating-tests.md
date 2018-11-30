@@ -4,7 +4,7 @@ These run automatically on [Travis](https://travis-ci.org/camdram/camdram) every
 
 All tests make use of the [PHPUnit](https://phpunit.de/manual/6.5/en/index.html) library. Functional tests (which simulate full web requests and validate the output) addtionally make use of functionality built in the Symfony framework, detailed [here](https://symfony.com/doc/3.4/testing.html).
 
-All tests live in the `tests/` folder, using a folder structure that mirrors the contents of `src/`. The [unit test for TextService](https://github.com/camdram/camdram/blob/master/tests/CamdramBundle/Tests/Service/TextServiceTest.php) is one of the simpler examples to get started with, and the [PHPUnit docs](http://phpunit.de/manual/6.5/en/writing-tests-for-phpunit.html) are excellent.
+All tests live in the `tests/` folder, using a folder structure that mirrors the contents of `src/`. The [unit test for TextService](/camdram/camdram/blob/master/tests/CamdramBundle/Service/TextServiceTest.php) is one of the simpler examples to get started with.
 
 The tests use an SQLite database, and the [DoctrineTestBundle](https://github.com/dmaicher/doctrine-test-bundle) is used to start a new transaction at the start of each test and roll it back at the end so that each test starts with a clean slate. A custom bootstrap file (tests/boostrap.php) creates the initial schema (if it doesn't already exist) but no data is populated - each test is responsible for creating the fixtures it requires.
 
@@ -33,7 +33,7 @@ Unit tests can also be a form of documentation of the underlying code (e.g. if y
 Functional tests are useful as they allow whole features and UI flows to be tested end-to-end, but they are a little slower than unit tests. Symfony comes with utilities to automatically drive the website as a user would and test for certain outcomes (e.g. there's a test that fills in the login form then ensures that you are logged in). They can be more brittle because they depend on the entire stack of dependencies (e.g. if there's a problem with the database then all the tests will fail even though the problem lies elsewhere).
 
 ## Travis CI
-`./runtests` is run automatically 'in the cloud' by Travis CI each time someone pushes new code to Github. The results and the status of any running tests can be viewed at https://travis-ci.org/camdram/camdram.
+`./runtests` is run automatically by Travis CI each time someone pushes new code to Github. The results and the status of any running tests can be viewed at https://travis-ci.org/camdram/camdram.
 
 `./check_dev_setup` also runs on Travis, which runs against a MySQL database. This validates certain common commands used by developers and ensures that the DB migrations are valid and in sync with the entity definitions.
 
