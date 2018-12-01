@@ -10,8 +10,6 @@ Welcome to the Camdram wiki!
 
 [E-mail processing](/camdram/camdram/wiki/E-mail-processing)
 
-[Infobase setup](/camdram/camdram/wiki/Infobase-setup)
-
 [Running and creating tests](Running-and-creating-tests)
 
 ### Post set-up guides
