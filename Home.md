@@ -14,7 +14,7 @@ Welcome to the Camdram wiki!
 
 ### Post set-up guides
 
-[A guide to the Camdram soure code](A-guide-to-the-Camdram-source-code)
+[A guide to the Camdram source code](A-guide-to-the-Camdram-source-code)
 
 [The Symfony environments](The-Symfony-environments)
 
