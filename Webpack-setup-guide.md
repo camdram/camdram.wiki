@@ -19,7 +19,7 @@ This avoids the need to set up a Node.js toolchain locally if the assets from HE
 ### Set up Webpack toolchain
 Node.js and the Yarn package manager are required to build assets.
 
-Unfortunately, the Node.js version in most package managers is insufficient, so we recommend installing the latest NodeJS LTS version (8.x at the time of writing) using the instructions at https://nodejs.org/en/download/package-manager for your distro.
+Unfortunately, the Node.js version in most package managers is insufficient, so we recommend installing the latest NodeJS LTS version (10.x at the time of writing) using the instructions at https://nodejs.org/en/download/package-manager for your distro.
 
 Yarn installation instructions can be found at https://yarnpkg.com/lang/en/docs/install/.
 
