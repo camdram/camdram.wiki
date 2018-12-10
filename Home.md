@@ -12,6 +12,8 @@ Welcome to the Camdram wiki!
 
 [Running and creating tests](Running-and-creating-tests)
 
+[Date/time handling](/camdram/camdram/wiki/Date-time-handling)
+
 ### Post set-up guides
 
 [A guide to the Camdram source code](A-guide-to-the-Camdram-source-code)
