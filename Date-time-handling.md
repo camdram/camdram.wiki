@@ -29,9 +29,9 @@ $builder->add('start_at', DateTimeType::class, [
 ```
 
 ## Elsewhere
-It most situations, it makes sense to leave DateTimes in UTC as long as possible, so . However if you need to generate user-visible date/times, then the Timezone has to be converted manually, e.g.:
+It most situations, it makes sense to leave DateTimes in UTC as long as possible to avoid comparing times from different timezones. However in places where you need to generate user-visible date/times, then the Timezone must be converted manually, e.g.:
 ```php
-$startAt = clone $show->getStartAt();
-$startAt->setTimezone(new \DateTimeZone("Europe/London"));
-return $startAt->format('H:i Y-m-d');
+$localStartAt = clone $show->getStartAt();
+$localStartAt->setTimezone(new \DateTimeZone("Europe/London"));
+return $localStartAt->format('H:i Y-m-d');
 ```
