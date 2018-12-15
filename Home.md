@@ -8,7 +8,7 @@ Welcome to the Camdram wiki!
 
 [ACL system](/camdram/camdram/wiki/ACL-system)
 
-[E-mail processing](/camdram/camdram/wiki/E-mail-processing)
+[E-mail processing](/camdram/camdram/wiki/Email-processing)
 
 [Running and creating tests](Running-and-creating-tests)
 
