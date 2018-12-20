@@ -35,3 +35,6 @@ $localStartAt = clone $show->getStartAt();
 $localStartAt->setTimezone(new \DateTimeZone("Europe/London"));
 return $localStartAt->format('H:i Y-m-d');
 ```
+
+## Time fields
+PHP isn't very good at handling time data without an associated date - MySQL time fields are deserialized to a DateTime object with the date fields set to the Unix epoch (1st January 1970). In generally, such situations should be avoided (e.g. by using a datetime field in the database), but use caution where should uses are necessary. Note that midnight on the 1st January 1970 in the UK was actually 11pm UTC (https://en.wikipedia.org/wiki/British_Summer_Time#Periods_of_deviation)..
