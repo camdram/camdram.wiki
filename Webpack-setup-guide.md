@@ -49,3 +49,29 @@ The [FOSJSRoutingBundle](https://symfony.com/doc/master/bundles/FOSJsRoutingBund
 The commands above include a hook to automatically trigger Symfony to regenerate this prior to the build, but it can also be run manually using:
 
     $ yarn js-routing
+
+### Content Security Policy
+
+Camdram has a content security policy that forbids inline scripts, unless they have been previously noted to exist in the `app/Resources/views` directory wrapped in special comment tags like:
+```html
+<script>
+{#- begin-CSP-permitted-script -#}
+// ...
+{#- end-CSP-permitted-script -#}
+</script>
+```
+Whitespace around the comment tags is fine. What is *not* fine is:
+```html
+<script>
+{#- begin-CSP-permitted-script -#}
+document.write("{{some variable}}");
+{#- end-CSP-permitted-script -#}
+</script>
+```
+as there is now variable user content in the script, so the hash of the source code on the server is not the hash of the script that gets delivered to the client. This is managed by the Python script `./gen-csp-hashes.py`. Webpack is configured to automatically run this as part of `yarn dev` and `yarn build`, although to save on compile time you can run it directly.
+
+The policy can be effectively disabled with:
+```bash
+echo -n "'unsafe-inline'" > web/build/csp_hashes.txt
+```
+to speed up development; this persists until you next run `yarn` or `./gen-csp-hashes.py`.
