@@ -2,12 +2,13 @@ A fresh checkout defaults to using an SQLite database for ease of setup. The liv
 
 This guide is designed for Debian-based linux distributions (e.g. Ubuntu). The steps for other distros should be similar (feel free to edit this page or create a new wiki page with any differences).
 
-### Install MySQL
+## Installing MySQL
+
 Run the following to install MySQL and the MySQL PHP extension from the repository:
 
-    sudo apt-get install mysql-server php-mysql phpmyadmin
+    sudo apt-get install default-mysql-server php-mysql phpmyadmin
 
-The above also installs PHPMyAdmin, which is a useful brower-based tool for administering a MySQL database. 
+The above also installs PHPMyAdmin, which is a useful brower-based tool for administering a MySQL database. On Debian, `default-mysql-server` will actually install MariaDB rather than MySQL proper; this is completely fine and compatible.
 
 During the installation it will ask you to set a root password for MySQL.
 
@@ -22,7 +23,20 @@ Create a database and a user for your copy of Camdram to use. You can either do 
 
 Use Ctrl+D to exit the MySQL shell.
 
-### Configure Camdram for MySQL
+### Setting `sql_mode`
+
+The `sql_mode` is a collection of settings for the database; for best results yours should match what is used on the production server.
+
+Currently this is `NO_AUTO_CREATE_USER,NO_ENGINE_SUBSTITUTION` and so you should add to your `my.cnf` (search for the correct location for your OS):
+
+```ini
+[mysqld]
+sql_mode = "NO_AUTO_CREATE_USER,NO_ENGINE_SUBSTITUTION"
+```
+
+then restart your MySQL server with `sudo service mysql restart`.
+
+## Configure Camdram for MySQL
 Open app/config/parameters.yml (in the Camdram checkout directory) and change the following line from:
 ```yaml
     env(DATABASE_URL): "sqlite:///%kernel.root_dir%/data/orm.db"
@@ -78,4 +92,4 @@ This will create a file with the current date and time in /app/DoctrineMigration
 The migration file is what will eventually be applied to the live database, so make sure it is correct before committing. It may be necessary to modify the automatically generated SQL in certain circumstances (e.g. if you change a field name, it'll remove the old column and add the new one, whereas it should just rename the column so that data is preserved). It is recommended to consolidate multiple migrations into one migration file before committing (e.g. by deleting the new migrations, running the migrations again on a fresh database and doing a diff again).
 
 ### Loading a database dump
-If you wish to import a database dump (e.g. if you have access to Tiberius and wish to import a copy of the live database), you are advised to completely delete and recreate the database before importing the .sql file, because while it's easy to delete the tables it's harder to delete all the foreign key constraints.
+If you wish to import a database dump (e.g. if you have access to Antigone and wish to import a copy of the live database), you are advised to completely delete and recreate the database before importing the .sql file, because while it's easy to delete the tables it's harder to delete all the foreign key constraints.
