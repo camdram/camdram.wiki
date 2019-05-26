@@ -6,9 +6,9 @@ This guide is designed for Debian-based linux distributions (e.g. Ubuntu). The s
 
 Run the following to install MySQL and the MySQL PHP extension from the repository:
 
-    sudo apt-get install default-mysql-server php-mysql phpmyadmin
+    sudo apt-get install default-mysql-server php-mysql
 
-The above also installs PHPMyAdmin, which is a useful brower-based tool for administering a MySQL database. On Debian, `default-mysql-server` will actually install MariaDB rather than MySQL proper; this is completely fine and compatible.
+<del>The above also installs PHPMyAdmin, which is a useful browser-based tool for administering a MySQL database.</del> (We have previously recommended `phpmyadmin` but it appears that this will not be released with Debian Buster as it is still incompatible with PHP 7.3.) On Debian, `default-mysql-server` will actually install MariaDB rather than MySQL proper; this is completely fine and compatible.
 
 During the installation it will ask you to set a root password for MySQL.
 
