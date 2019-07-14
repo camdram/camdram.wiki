@@ -28,4 +28,4 @@ Welcome to the Camdram wiki!
 
 [External API registration](/camdram/camdram/wiki/API-registration)
 
-[Elasticsearch setup guide](/camdram/camdram/wiki/Elasticsearch-setup-guide)
+[Elasticsearch setup guide](/camdram/camdram/wiki/Elasticsearch-guide)
