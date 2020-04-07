@@ -23,15 +23,15 @@ Create a database and a user for your copy of Camdram to use. You can either do 
 
 Use Ctrl+D to exit the MySQL shell.
 
-### Setting `sql_mode`
+### MySQL settings
 
-The `sql_mode` is a collection of settings for the database; for best results yours should match what is used on the production server.
-
-Currently this is `NO_AUTO_CREATE_USER,NO_ENGINE_SUBSTITUTION` and so you should add to your `my.cnf` (search for the correct location for your OS):
+The `sql_mode` is a collection of settings for the database; for best results yours should match what is used on the production server. Currently this is `NO_AUTO_CREATE_USER,NO_ENGINE_SUBSTITUTION`. The search functionality also requires additional settings. You should add to your `my.cnf` (search for the correct location for your OS):
 
 ```ini
 [mysqld]
 sql_mode = "NO_AUTO_CREATE_USER,NO_ENGINE_SUBSTITUTION"
+innodb_ft_min_token_size=2
+ft_min_word_len=2
 ```
 
 then restart your MySQL server with `sudo service mysql restart`.
