@@ -1,4 +1,4 @@
-The key feature of the ACL system is that the controllers do not have to contain logic of who can add/edit/delete/view what - it's all handled elsewhere. I.e. in a controller one can go:
+The key feature of the ACL system is that the controllers do not have to contain logic of who can add/edit/delete/view what - it's all handled elsewhere. So, in a controller, one can go
 
    $this->get('camdram.security.acl.helper')->isGranted('EDIT', $entity)
 
