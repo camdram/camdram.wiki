@@ -1,31 +1,47 @@
-Generate a bunch of passwords on your local machine:
+These instructions detail how to add a new Camdram Web Team member to all our systems. It is assumed that this new member's CRSid is `spqr2`.
+
+## Create them a Linux account on Antigone
+
 ```bash
-head -c 100 /dev/urandom | base64 | cut -c 1-12,13-24,25-36,37-48 --output-delimiter=' '
+sudo adduser spqr2
+sudo usermod -aG adm,sudo,www-data,db-backup,camdram,deploy spqr2
 ```
 
-On Antigone, assuming a new user's CRSID is spqr1:
+## Create them a MySQL account
+
 ```bash
-sudo adduser spqr1
-groups spqr1
-# Output:
-# spqr1 : spqr1
-sudo usermod -aG sudo,camdram,db-backup spqr1
-groups spqr1
-# Output:
-# spqr1 : spqr1 sudo camdram db-backup
+# First generate a random password.
+dd if=/dev/urandom bs=1 count=128 2>/dev/null | sha256sum | base64 -w 0 | cut -c 1-32
+
+# Then load up a MySQL console.
 sudo mysql -u root
 ```
 
-At the MySQL prompt:
 ```mysql
-CREATE USER 'spqr1'@'localhost' IDENTIFIED BY 'password2';
-GRANT ALL ON *.* TO 'spqr1'@'localhost';
+CREATE USER 'spqr2'@'localhost' IDENTIFIED BY 'random_password_from_above';
+GRANT ALL ON *.* TO 'spqr2'@'localhost';
 ```
-At https://www.camdram.net/societies/camdram/admin/edit, add the new admin's email in the box.
 
-Back at the console:
+## Create them a Postal account
+
 ```bash
-camdram-console camdram:admins --grant=spqr1@cam.ac.uk
-sudo -u postal /home/postal/app/bin/postal make-user # use your third password
+sudo postal make-user
 ```
 
+## Make them an admin in prod
+
+```bash
+/usr/local/bin/camdram-console camdram:admins --grant=spqr2@cam.ac.uk
+```
+
+## Add them as a Camdram society admin
+
+Go to https://www.camdram.net/societies/camdram/admin/edit and add their account email address.
+
+## Add them as an SRCF society/group admin
+
+Go to https://control.srcf.net/societies/camdram/admins/add and type in their CRSid.
+
+## Make them a member of the GitHub organisation
+
+Go to https://github.com/orgs/camdram/people, click 'Invite member' and type in their email address.
