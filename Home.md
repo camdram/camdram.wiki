@@ -1,7 +1,5 @@
 Welcome to the Camdram wiki!
 
-[Development plan](/camdram/camdram/wiki/Development-plan)
-
 [Software stack](/camdram/camdram/wiki/Software-stack)
 
 [Console Tools](/camdram/camdram/wiki/Console-Tools)
