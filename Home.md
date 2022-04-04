@@ -14,7 +14,7 @@ Welcome to the Camdram wiki!
 
 ### Post set-up guides
 
-[A guide to the Camdram source code](A-guide-to-the-Camdram-source-code)
+[Adding a new Camdram admin](Adding-a-new-Camdram-admin)
 
 [The Symfony environments](The-Symfony-environments)
 
@@ -25,5 +25,3 @@ Welcome to the Camdram wiki!
 [Setting up a MySQL database](Setting-up-a-MySQL-database)
 
 [External API registration](/camdram/camdram/wiki/API-registration)
-
-[Elasticsearch setup guide](/camdram/camdram/wiki/Elasticsearch-guide)
