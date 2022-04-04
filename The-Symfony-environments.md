@@ -9,7 +9,7 @@ When using the Symfony console (`php app/console`) the `--env` flag can be used 
 The environments are configured using YAML files in the 'app' folder. config.yml contains the default configuration, and one of config_prod.yml, config_dev.yml and config_test.yml is loaded to override certain values. There is also a routing_dev.yml and a routing_test.yml which contains routing changes in the dev and test environments (e.g. it disables the HTTPS requirement for login routes)
 
 ## Resetting the production environment
-As mentioned above, many changes to the source code do not take effect automatically in the production environment for reasons of efficiency. The following commands must be run (e.g. when doing a release on Tiberius):
+As mentioned above, many changes to the source code do not take effect automatically in the production environment for reasons of efficiency. The following commands must be run (e.g. when doing a release on Antigone):
 
 Clear the cache: `php app/console cache:clear --env=prod`
 
