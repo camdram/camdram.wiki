@@ -1,6 +1,6 @@
 The 'stack' of software that the Camdram web application is built on, top-down:
 
-1. jQuery, a bunch of other JS libraries and [SCSS][1] to produce a responsive UI. 
+1. JavaScript and [SCSS][1] to produce a responsive UI. 
 2. [Twig][2] template engine to populate the shiny Camdram with content.
 3. [Symfony][3] PHP Framework. 
 4. Regular open-source LAMP server.
