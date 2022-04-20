@@ -45,3 +45,12 @@ Go to https://control.srcf.net/societies/camdram/admins/add and type in their CR
 ## Make them a member of the GitHub organisation
 
 Go to https://github.com/orgs/camdram/people, click 'Invite member' and type in their email address.
+
+## Add their email to email-webtools
+
+Login to the SRCF, then:
+
+```
+nano /societies/camdram/ewt/.env
+sudo -Hu camdram XDG_RUNTIME_DIR=/run/user/$(id -u camdram) systemctl --user restart email-webtools
+```
