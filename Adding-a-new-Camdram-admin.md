@@ -28,6 +28,8 @@ GRANT ALL ON *.* TO 'spqr2'@'localhost';
 sudo postal make-user
 ```
 
+Go to https://mail.camdram.net/users. First add them as an ordinary user with access to the 'Camdram' organisation, then make them an admin. You have to do it this way or else Bad Things will happen. You can check that a user account retains its mapping to the Camdram organisation after having been made an admin by selecting 'No - do not grant admin access' and ensuring that the Camdram checkbox is ticked, before pressing the 'Back to user list' button to cancel.
+
 ## Make them an admin in prod
 
 ```bash
