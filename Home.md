@@ -14,8 +14,6 @@ Welcome to the Camdram wiki!
 
 ### Post set-up guides
 
-[Adding a new Camdram admin](Adding-a-new-Camdram-admin)
-
 [The Symfony environments](The-Symfony-environments)
 
 [Webpack setup guide](/camdram/camdram/wiki/Webpack-setup-guide)
@@ -25,3 +23,11 @@ Welcome to the Camdram wiki!
 [Setting up a MySQL database](Setting-up-a-MySQL-database)
 
 [External API registration](/camdram/camdram/wiki/API-registration)
+
+### Admin Links
+
+[Adding a new Camdram admin](Adding-a-new-Camdram-admin)
+
+[Links for the Web Team](Links-for-the-Web-Team)
+
+[Lecture for New Web Team Members](Lecture-for-New-Web-Team-Members)
